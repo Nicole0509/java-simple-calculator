@@ -49,7 +49,6 @@ public class Main {
 
         System.out.println("Simple Calculator Results (multiple pairs):");
 
-        int index = 1;
         for (double[] pair : pairs) {
             double x = pair[0];
             double y = pair[1];
@@ -65,7 +64,6 @@ public class Main {
             }
 
             System.out.println();
-            index++;
         }
     }
 }
